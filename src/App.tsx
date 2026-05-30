@@ -33,7 +33,7 @@ export default function App() {
     for (let i = 1; i <= TOTAL_FRAMES; i++) {
       const img = new Image();
       const frameStr = String(i).padStart(3, '0');
-      img.src = `/images/ezgif-frame-${frameStr}.jpg`;
+      img.src = `${import.meta.env.BASE_URL}images/ezgif-frame-${frameStr}.jpg`;
 
       const handleLoad = () => {
         if (!isMounted) return;

@@ -612,9 +612,9 @@ body {
     right: 12px;
     left: 12px;
     width: auto;
-    max-height: 32vh;
+    max-height: 45vh;
     top: auto;
-    bottom: 120px;
+    bottom: 24px;
     transform: none;
     animation: slideUpMobile 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
